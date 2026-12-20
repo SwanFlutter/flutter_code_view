@@ -3,8 +3,10 @@
 import 'package:flutter/painting.dart';
 
 const Map<String, TextStyle> nightOwlTheme = {
-  'root':
-      TextStyle(backgroundColor: Color(0xFF011627), color: Color(0xFFD6DEEB)),
+  'root': TextStyle(
+    backgroundColor: Color(0xFF011627),
+    color: Color(0xFFD6DEEB),
+  ),
   'keyword': TextStyle(color: Color(0xFFC792EA), fontStyle: FontStyle.italic),
   'built_in': TextStyle(color: Color(0xFFADDB67), fontStyle: FontStyle.italic),
   'type': TextStyle(color: Color(0xFF82AAFF)),
@@ -39,12 +41,18 @@ const Map<String, TextStyle> nightOwlTheme = {
   'quote': TextStyle(color: Color(0xFF697098), fontStyle: FontStyle.italic),
   'selector-tag': TextStyle(color: Color(0xFFFF6363)),
   'selector-id': TextStyle(color: Color(0xFFFAD430)),
-  'selector-class':
-      TextStyle(color: Color(0xFFADDB67), fontStyle: FontStyle.italic),
-  'selector-attr':
-      TextStyle(color: Color(0xFFC792EA), fontStyle: FontStyle.italic),
-  'selector-pseudo':
-      TextStyle(color: Color(0xFFC792EA), fontStyle: FontStyle.italic),
+  'selector-class': TextStyle(
+    color: Color(0xFFADDB67),
+    fontStyle: FontStyle.italic,
+  ),
+  'selector-attr': TextStyle(
+    color: Color(0xFFC792EA),
+    fontStyle: FontStyle.italic,
+  ),
+  'selector-pseudo': TextStyle(
+    color: Color(0xFFC792EA),
+    fontStyle: FontStyle.italic,
+  ),
   'template-tag': TextStyle(color: Color(0xFFC792EA)),
   'template-variable': TextStyle(color: Color(0xFFADDB67)),
   'addition': TextStyle(color: Color(0xFFADDB67), fontStyle: FontStyle.italic),

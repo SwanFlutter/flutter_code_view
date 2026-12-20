@@ -84,4 +84,4 @@
 /// - And 75+ more themes
 ///
 /// @nodoc
-library flutter_code_view_docs;
+library;

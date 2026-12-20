@@ -1,3 +1,10 @@
+## 0.1.0
+
+* Migration to Dart 3.14 and Flutter 3.50
+
+
+---
+
 ## 0.0.7
 
 * Fix Pass static analysis
